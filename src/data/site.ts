@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: "Prasanna",
   role: "Software Engineer",
   headline: "Software engineer building React & Next.js apps",
-  tagline: "Software engineer — React, Next.js, TypeScript.",
+  tagline: "Software engineer  React, Next.js, TypeScript.",
   title: "Prasanna | Software Engineer (React, Next.js)",
   description:
     "Software engineer with 2.5+ years building web apps in React and Next.js. Based in Lalitpur, Nepal.",

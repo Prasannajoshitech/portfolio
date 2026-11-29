@@ -54,7 +54,7 @@ export default function Hero() {
             className="mt-6 text-base leading-relaxed text-muted sm:text-[1.05rem] sm:leading-7"
           >
             About 2.5 years with JavaScript, React, and Next.js. Currently a
-            Software Engineer at Dome Infosys—building apps that stay clear on a
+            Software Engineer building apps that stay clear on a
             phone and easy to maintain later.
           </motion.p>
 
