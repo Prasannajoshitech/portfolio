@@ -25,8 +25,18 @@ import { scalableReactFolderStructure } from "./scalable-react-folder-structure"
 import { accessibleReactForms } from "./accessible-react-forms";
 import { tailwindDesignSystems } from "./tailwind-design-systems";
 import { debuggingReactRerenders } from "./debugging-react-rerenders";
+import { reactJsPracticalGuide } from "./react-js-practical-guide";
+import { howMuchDevelopersEarn } from "./how-much-developers-earn";
+import { freelanceDeveloperRatesNepal } from "./freelance-developer-rates-nepal";
+import { remoteVsLocalDeveloperSalary } from "./remote-vs-local-developer-salary";
+import { skillsThatRaiseDeveloperIncome } from "./skills-that-raise-developer-income";
 
 export const blogPosts: BlogPost[] = [
+  reactJsPracticalGuide,
+  howMuchDevelopersEarn,
+  freelanceDeveloperRatesNepal,
+  remoteVsLocalDeveloperSalary,
+  skillsThatRaiseDeveloperIncome,
   debuggingReactRerenders,
   tailwindDesignSystems,
   accessibleReactForms,

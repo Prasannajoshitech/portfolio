@@ -121,24 +121,49 @@ export default function ProjectPage() {
           </motion.section>
         ) : null}
 
-        {related.length > 0 ? (
-          <aside className="mt-16 border-t border-border pt-10">
-            <h2 className="text-lg font-semibold text-ink">Related projects</h2>
-            <ul className="mt-4 space-y-2">
-              {related.map((item) => (
-                <li key={item.id}>
-                  <Link
-                    to={`/projects/${item.slug}`}
-                    className="link-underline text-ink"
-                  >
-                    {item.title}
-                  </Link>
-                  <span className="text-sm text-muted"> — {item.category}</span>
-                </li>
-              ))}
-            </ul>
-          </aside>
-        ) : null}
+        <aside className="mt-16 border-t border-border pt-10">
+          <h2 className="text-lg font-semibold text-ink">
+            Built by a software engineer in Nepal
+          </h2>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
+            Need a similar build? Talk with a{" "}
+            <Link to="/" className="link-underline text-ink">
+              software engineer in Nepal
+            </Link>
+            , explore{" "}
+            <Link to="/services" className="link-underline text-ink">
+              software development services
+            </Link>
+            , or hire a{" "}
+            <Link
+              to="/services/mern-developer"
+              className="link-underline text-ink"
+            >
+              MERN developer in Nepal
+            </Link>
+            .
+          </p>
+          {related.length > 0 ? (
+            <>
+              <h3 className="mt-8 text-base font-semibold text-ink">
+                Related projects
+              </h3>
+              <ul className="mt-4 space-y-2">
+                {related.map((item) => (
+                  <li key={item.id}>
+                    <Link
+                      to={`/projects/${item.slug}`}
+                      className="link-underline text-ink"
+                    >
+                      {item.title}
+                    </Link>
+                    <span className="text-sm text-muted"> — {item.category}</span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+        </aside>
       </Container>
     </motion.div>
   );

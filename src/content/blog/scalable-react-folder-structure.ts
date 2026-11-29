@@ -202,5 +202,7 @@ Refactoring the structure is cheap early and miserable late, so move folders the
 ## Conclusion
 
 A scalable structure comes down to boundaries: group code by feature, keep shared code domain-free, let dependencies flow one way, and expose each feature through a small public API. Back the rules with lint checks so they survive deadlines and new teammates. Start simple, add structure when the pain appears, and the codebase stays easy to navigate as it grows.
+
+More React notes live in the [React.js practical guide](/blog/react-js-practical-guide). Need help shipping a product UI? Talk to a [software expert in Nepal](/).
 `,
 };

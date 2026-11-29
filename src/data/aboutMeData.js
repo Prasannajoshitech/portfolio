@@ -1,7 +1,7 @@
 export const aboutMeData = [
   {
     id: 1,
-    bio: "I'm Prasanna Joshi, a software engineer in Lalitpur, Nepal, with about 2.5 years of experience. I spend most of my time on JavaScript, React, and Next.js—building apps that stay fast and easy to maintain. Right now I work at Dome Infosys as a Software Engineer.",
+    bio: "I'm Prasanna Joshi, a software engineer in Lalitpur, Nepal, with about 2.5 years of experience.",
   },
   {
     id: 2,

@@ -1,11 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Prasanna Joshi — Blog</title>
+    <title>Prasanna Joshi — Software Engineer in Nepal</title>
     <link>https://prasannajoshi.com.np/blog</link>
-    <description>Practical notes on React, TypeScript, performance, and shipping.</description>
+    <description>Practical notes on React, TypeScript, performance, career, and shipping from a software engineer in Nepal.</description>
     <language>en</language>
     <atom:link href="https://prasannajoshi.com.np/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[React.js: A Practical Guide From Folder Structure to Forms]]></title>
+      <link>https://prasannajoshi.com.np/blog/react-js-practical-guide</link>
+      <guid>https://prasannajoshi.com.np/blog/react-js-practical-guide</guid>
+      <pubDate>Sun, 22 Mar 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Pillar guide to React.js for production apps—structure, TypeScript, re-renders, forms, and performance.]]></description>
+    </item>
+    <item>
+      <title><![CDATA[How Much Can a Developer Earn in a Year?]]></title>
+      <link>https://prasannajoshi.com.np/blog/how-much-developers-earn-in-a-year</link>
+      <guid>https://prasannajoshi.com.np/blog/how-much-developers-earn-in-a-year</guid>
+      <pubDate>Fri, 20 Mar 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[A practical look at yearly developer earnings—Nepal salaries, remote rates, freelance vs full-time.]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Freelance Developer Rates in Nepal: How to Price Without Guessing]]></title>
+      <link>https://prasannajoshi.com.np/blog/freelance-developer-rates-nepal</link>
+      <guid>https://prasannajoshi.com.np/blog/freelance-developer-rates-nepal</guid>
+      <pubDate>Wed, 18 Mar 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[How freelance developers in Nepal can price websites and apps—project fees and day rates.]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Remote vs Local Developer Salary: What Changes the Yearly Total]]></title>
+      <link>https://prasannajoshi.com.np/blog/remote-vs-local-developer-salary</link>
+      <guid>https://prasannajoshi.com.np/blog/remote-vs-local-developer-salary</guid>
+      <pubDate>Mon, 16 Mar 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Compare remote and local developer pay for engineers in Nepal.]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Skills That Raise Developer Income Faster Than Collecting Frameworks]]></title>
+      <link>https://prasannajoshi.com.np/blog/skills-that-raise-developer-income</link>
+      <guid>https://prasannajoshi.com.np/blog/skills-that-raise-developer-income</guid>
+      <pubDate>Sat, 14 Mar 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Which skills actually raise developer earnings: shipping evidence, communication, React depth.]]></description>
+    </item>
     <item>
       <title><![CDATA[Debugging React Re-renders: A Practical Checklist I Use Before Profiling]]></title>
       <link>https://prasannajoshi.com.np/blog/debugging-react-rerenders</link>

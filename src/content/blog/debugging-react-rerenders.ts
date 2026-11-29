@@ -215,5 +215,10 @@ Cross-check with the browser's Performance panel, because sometimes the slow par
 
 ## Conclusion
 
-Most re-render problems resolve before the Profiler, in a predictable order: confirm it's actually slow, move state closer to where it's used, stabilise props that cross memo boundaries, split and memoize context values, use stable keys and module-level components, and cut effects that mirror state. Reach for \`memo\`, \`useMemo\` and \`useCallback\` last, and only where something downstream compares by reference. Then profile, change one thing, and measure again.`,
+Most re-render problems resolve before the Profiler, in a predictable order: confirm it's actually slow, move state closer to where it's used, stabilise props that cross memo boundaries, split and memoize context values, use stable keys and module-level components, and cut effects that mirror state. Reach for \`memo\`, \`useMemo\` and \`useCallback\` last, and only where something downstream compares by reference. Then profile, change one thing, and measure again.
+
+## Keep reading
+
+This sits under the [React.js practical guide](/blog/react-js-practical-guide). For product work or a free consultation, visit the [software engineer in Nepal](/) home page.
+`,
 };

@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import profileImage from "../img/mypic1.jpg";
 import { aboutMeData } from "../data/about";
 import { educationData } from "../data/education";
 import { experienceData } from "../data/experience";
@@ -16,7 +15,7 @@ export default function AboutPage() {
     <>
       <Seo
         title="About"
-        description="About Prasanna Joshi — software engineer in Lalitpur working with React, Next.js, and TypeScript."
+        description="About Prasanna Joshi, software engineer in Lalitpur working with React, Next.js, and TypeScript."
         path="/about"
         type="profile"
         breadcrumbs={[
@@ -47,15 +46,18 @@ export default function AboutPage() {
 
       <Container size="prose" className="py-12 sm:py-16">
         <Reveal>
-          <img
-            src={profileImage}
-            alt={siteConfig.photoAlt}
-            width={720}
-            height={480}
-            loading="eager"
-            decoding="async"
-            className="aspect-[3/2] w-full rounded-2xl object-cover"
-          />
+          <picture>
+            <source srcSet={siteConfig.photo} type="image/webp" />
+            <img
+              src={siteConfig.photoJpg}
+              alt={siteConfig.photoAlt}
+              width={720}
+              height={900}
+              loading="eager"
+              decoding="async"
+              className="aspect-[4/5] w-full max-w-md rounded-2xl object-cover sm:max-w-lg"
+            />
+          </picture>
         </Reveal>
 
         <div className="mt-10 space-y-5 text-base leading-relaxed text-muted">

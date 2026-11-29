@@ -6,6 +6,31 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://prasannajoshi.com.np/services</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/services/software-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/services/frontend-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/services/mern-developer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/services/full-stack-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://prasannajoshi.com.np/projects</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -19,6 +44,16 @@
     <loc>https://prasannajoshi.com.np/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/privacy-policy</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/terms-and-conditions</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://prasannajoshi.com.np/projects/jobscater</loc>
@@ -79,6 +114,31 @@
     <loc>https://prasannajoshi.com.np/projects/kbfeltnwool</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/blog/react-js-practical-guide</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/blog/how-much-developers-earn-in-a-year</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/blog/freelance-developer-rates-nepal</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/blog/remote-vs-local-developer-salary</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://prasannajoshi.com.np/blog/skills-that-raise-developer-income</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prasannajoshi.com.np/blog/debugging-react-rerenders</loc>

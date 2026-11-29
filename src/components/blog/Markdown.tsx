@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeHighlight from "rehype-highlight";
@@ -54,16 +55,29 @@ export default function Markdown({ content }: MarkdownProps) {
       }
       return <pre>{children}</pre>;
     },
-    a: ({ href, children }) => (
-      <a
-        href={href}
-        className="text-accent underline-offset-2 hover:underline"
-        target={href?.startsWith("http") ? "_blank" : undefined}
-        rel={href?.startsWith("http") ? "noopener noreferrer" : undefined}
-      >
-        {children}
-      </a>
-    ),
+    a: ({ href, children }) => {
+      const isInternal = href?.startsWith("/") && !href.startsWith("//");
+      if (isInternal && href) {
+        return (
+          <Link
+            to={href}
+            className="text-accent underline-offset-2 hover:underline"
+          >
+            {children}
+          </Link>
+        );
+      }
+      return (
+        <a
+          href={href}
+          className="text-accent underline-offset-2 hover:underline"
+          target={href?.startsWith("http") ? "_blank" : undefined}
+          rel={href?.startsWith("http") ? "noopener noreferrer" : undefined}
+        >
+          {children}
+        </a>
+      );
+    },
   };
 
   return (

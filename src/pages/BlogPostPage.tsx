@@ -18,12 +18,28 @@ import Seo from "../components/Seo";
 import Container from "../components/ui/Container";
 import Tag from "../components/ui/Tag";
 import BlogCard from "../components/BlogCard";
+import BlogCover from "../components/BlogCover";
 import Markdown, { extractHeadings } from "../components/blog/Markdown";
 import ReadingProgress from "../components/blog/ReadingProgress";
 import TableOfContents from "../components/blog/TableOfContents";
 import Reveal from "../components/Reveal";
 import HeroBackdrop from "../components/HeroBackdrop";
-import profileImage from "../img/mypic1.jpg";
+
+const homeKeywordLinks = [
+  "software engineer in Nepal",
+  "software expert in Nepal",
+  "developer in Nepal",
+  "React developer in Nepal",
+  "MERN developer in Nepal",
+] as const;
+
+function homeLinkText(slug: string) {
+  let hash = 0;
+  for (let i = 0; i < slug.length; i += 1) {
+    hash = (hash + slug.charCodeAt(i) * (i + 1)) % homeKeywordLinks.length;
+  }
+  return homeKeywordLinks[hash];
+}
 
 function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString("en-US", {
@@ -132,13 +148,16 @@ export default function BlogPostPage() {
 
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <div className="flex items-center gap-3">
-                <img
-                  src={profileImage}
-                  alt=""
-                  width={40}
-                  height={40}
-                  className="h-10 w-10 rounded-full object-cover ring-1 ring-border"
-                />
+                <picture>
+                  <source srcSet={siteConfig.photo} type="image/webp" />
+                  <img
+                    src={siteConfig.photoJpg}
+                    alt=""
+                    width={40}
+                    height={40}
+                    className="h-10 w-10 rounded-full object-cover ring-1 ring-border"
+                  />
+                </picture>
                 <div>
                   <p className="text-sm font-medium text-ink">{siteConfig.name}</p>
                   <p className="font-mono text-[11px] text-muted">
@@ -164,14 +183,12 @@ export default function BlogPostPage() {
 
           <Reveal delay={0.06}>
             <div className="relative mt-10 overflow-hidden rounded-3xl border border-border shadow-card">
-              <img
-                src={post.coverImage}
+              <BlogCover
+                title={post.title}
+                slug={post.slug}
                 alt={post.coverAlt}
-                width={1200}
-                height={630}
-                loading="eager"
-                decoding="async"
-                className="aspect-[1.9/1] w-full object-cover"
+                src={post.coverImage}
+                readingMinutes={post.readingTimeMinutes}
               />
             </div>
           </Reveal>
@@ -270,16 +287,19 @@ export default function BlogPostPage() {
             </button>
           </div>
 
-          {/* Author */}
+          {/* Author + SEO internal link to home */}
           <div className="mt-12 overflow-hidden rounded-3xl border border-border bg-surface-elevated">
             <div className="flex flex-col gap-5 p-6 sm:flex-row sm:items-center sm:p-8">
-              <img
-                src={profileImage}
-                alt={siteConfig.photoAlt}
-                width={88}
-                height={88}
-                className="h-20 w-20 rounded-2xl object-cover ring-1 ring-border"
-              />
+              <picture>
+                <source srcSet={siteConfig.photo} type="image/webp" />
+                <img
+                  src={siteConfig.photoJpg}
+                  alt={siteConfig.photoAlt}
+                  width={88}
+                  height={88}
+                  className="h-20 w-20 rounded-2xl object-cover ring-1 ring-border"
+                />
+              </picture>
               <div className="min-w-0 flex-1">
                 <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent">
                   Written by
@@ -291,6 +311,9 @@ export default function BlogPostPage() {
                   {siteConfig.tagline} Based in {siteConfig.location}.
                 </p>
                 <div className="mt-4 flex flex-wrap gap-3 text-sm">
+                  <Link to="/" className="link-underline text-ink">
+                    {homeLinkText(post.slug)}
+                  </Link>
                   <Link to="/about" className="link-underline text-ink">
                     About me
                   </Link>

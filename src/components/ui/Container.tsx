@@ -14,7 +14,7 @@ export default function Container({
 }: ContainerProps) {
   const max = size === "prose" ? "max-w-prose" : "max-w-content";
   return (
-    <div className={`mx-auto w-full ${max} px-4 sm:px-6 ${className}`.trim()}>
+    <div className={`container max-w-[69rem] mx-auto w-full ${max} px-4 sm:px-6 ${className}`.trim()}>
       {children}
     </div>
   );

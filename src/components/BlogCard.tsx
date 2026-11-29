@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { FiArrowUpRight, FiClock } from "react-icons/fi";
 import type { BlogPost } from "../content/blog";
+import BlogCover from "./BlogCover";
 import Reveal from "./Reveal";
 import Tag from "./ui/Tag";
 
@@ -36,21 +37,16 @@ export default function BlogCard({
           className="grid focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:grid-cols-[1.15fr_1fr]"
           aria-label={`Read ${post.title}`}
         >
-          <div className="relative min-h-[240px] overflow-hidden sm:min-h-[300px]">
-            <img
-              src={post.coverImage}
+          <div className="relative min-h-[220px] overflow-hidden sm:min-h-[280px]">
+            <BlogCover
+              title={post.title}
+              slug={post.slug}
               alt={post.coverAlt}
-              width={1200}
-              height={630}
-              loading="eager"
-              decoding="async"
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+              src={post.coverImage}
+              fill
+              className="absolute inset-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02]"
             />
-            <div
-              aria-hidden
-              className="absolute inset-0 bg-gradient-to-t from-surface via-surface/20 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:via-surface/10 lg:to-surface-elevated"
-            />
-            <span className="absolute left-5 top-5 rounded-full border border-accent/50 bg-surface/85 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-accent backdrop-blur-sm">
+            <span className="absolute left-5 top-5 z-20 rounded-full border border-accent/50 bg-surface/85 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-accent backdrop-blur-sm">
               Featured
             </span>
           </div>
@@ -96,14 +92,16 @@ export default function BlogCard({
           to={`/blog/${post.slug}`}
           className="flex gap-4 rounded-2xl border border-border bg-surface-elevated p-3 transition duration-200 hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-card focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
-          <img
-            src={post.coverImage}
-            alt=""
-            width={120}
-            height={80}
-            loading="lazy"
-            className="h-20 w-28 shrink-0 rounded-xl object-cover"
-          />
+          <div className="h-20 w-28 shrink-0 overflow-hidden rounded-xl">
+            <BlogCover
+              title={post.title}
+              slug={post.slug}
+              alt=""
+              src={post.coverImage}
+              fill
+              className="[&>div:last-child]:p-2 [&>div:last-child>p:first-child]:line-clamp-2 [&>div:last-child>p:first-child]:text-[10px] [&>div:last-child>p:first-child]:leading-tight"
+            />
+          </div>
           <div className="min-w-0 flex-1 py-0.5">
             <p className="font-mono text-[10px] uppercase tracking-wider text-muted">
               {formatDate(post.datePublished)} · {post.readingTimeMinutes} min
@@ -128,19 +126,14 @@ export default function BlogCard({
         className="relative block overflow-hidden"
         aria-label={`Read ${post.title}`}
       >
-        <img
-          src={post.coverImage}
+        <BlogCover
+          title={post.title}
+          slug={post.slug}
           alt={post.coverAlt}
-          width={1200}
-          height={630}
-          loading="lazy"
-          decoding="async"
-          className="aspect-[16/10] w-full object-cover transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+          src={post.coverImage}
+          readingMinutes={post.readingTimeMinutes}
+          className="transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02]"
         />
-        <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full border border-border/70 bg-surface/90 px-2.5 py-1 font-mono text-[10px] text-muted backdrop-blur-sm">
-          <FiClock aria-hidden className="h-3 w-3" />
-          {post.readingTimeMinutes} min
-        </span>
       </Link>
 
       <div className="flex flex-1 flex-col p-5 sm:p-6">
